@@ -55,7 +55,7 @@ jobs:
         run: docker save lottie-to-apng:${{ inputs.arch }} -o ${{ runner.temp }}/lottie-to-apng-${{ inputs.arch }}.tar
 
       - name: Upload lottie-to-apng as artifact
-        uses: actions/upload-artifact@v7.0.1
+        uses: actions/upload-artifact@v7.0.2
         with:
           name: docker-image-lottie-to-apng-${{ inputs.arch }}
           path: ${{ runner.temp }}/lottie-to-apng-${{ inputs.arch }}.tar
@@ -75,7 +75,7 @@ jobs:
         run: docker save lottie-to-gif:${{ inputs.arch }} -o ${{ runner.temp }}/lottie-to-gif-${{ inputs.arch }}.tar
 
       - name: Upload lottie-to-gif as artifact
-        uses: actions/upload-artifact@v7.0.1
+        uses: actions/upload-artifact@v7.0.2
         with:
           name: docker-image-lottie-to-gif-${{ inputs.arch }}
           path: ${{ runner.temp }}/lottie-to-gif-${{ inputs.arch }}.tar
@@ -95,7 +95,7 @@ jobs:
         run: docker save lottie-to-png:${{ inputs.arch }} -o ${{ runner.temp }}/lottie-to-png-${{ inputs.arch }}.tar
 
       - name: Upload lottie-to-png as artifact
-        uses: actions/upload-artifact@v7.0.1
+        uses: actions/upload-artifact@v7.0.2
         with:
           name: docker-image-lottie-to-png-${{ inputs.arch }}
           path: ${{ runner.temp }}/lottie-to-png-${{ inputs.arch }}.tar
@@ -115,7 +115,7 @@ jobs:
         run: docker save lottie-to-webp:${{ inputs.arch }} -o ${{ runner.temp }}/lottie-to-webp-${{ inputs.arch }}.tar
 
       - name: Upload lottie-to-webp as artifact
-        uses: actions/upload-artifact@v7.0.1
+        uses: actions/upload-artifact@v7.0.2
         with:
           name: docker-image-lottie-to-webp-${{ inputs.arch }}
           path: ${{ runner.temp }}/lottie-to-webp-${{ inputs.arch }}.tar
@@ -135,7 +135,7 @@ jobs:
         run: docker save lottie-to-webm:${{ inputs.arch }} -o ${{ runner.temp }}/lottie-to-webm-${{ inputs.arch }}.tar
 
       - name: Upload lottie-to-webm as artifact
-        uses: actions/upload-artifact@v7.0.1
+        uses: actions/upload-artifact@v7.0.2
         with:
           name: docker-image-lottie-to-webm-${{ inputs.arch }}
           path: ${{ runner.temp }}/lottie-to-webm-${{ inputs.arch }}.tar
@@ -147,7 +147,7 @@ jobs:
           docker rm -v $id
 
       - name: Upload executable as artifact
-        uses: actions/upload-artifact@v7.0.1
+        uses: actions/upload-artifact@v7.0.2
         with:
           name: ${{ inputs.output-artifact-name }}
           path: bin/lottie_to_png
