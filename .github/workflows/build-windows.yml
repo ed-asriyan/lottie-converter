@@ -65,7 +65,7 @@ jobs:
         run: cmake --build --preset conan-release
 
       - name: Upload executable as artifact
-        uses: actions/upload-artifact@v7.0.1
+        uses: actions/upload-artifact@v7.0.2
         with:
           name: ${{ inputs.output-artifact-name }}
           path: bin/lottie_to_png.exe
